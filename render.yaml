@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: roseone-rent-a-car
+    runtime: static
+    buildCommand: echo "ROSEONE RENT A CAR - static site"
+    staticPublishPath: .
